@@ -1,0 +1,7 @@
+{
+  "name": "Docker Compose para WordPress",
+  "description": "Explicación interactiva y justificación técnica sobre Docker Compose en entornos WordPress con PHP, MySQL y Redis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
